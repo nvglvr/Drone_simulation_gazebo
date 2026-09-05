@@ -1,0 +1,7 @@
+# Python dependencies for the autonomous drone survey pipeline.
+#
+# NOTE: record_camera_feed.py also imports the Gazebo Python bindings
+# (gz.transport, gz.msgs). Those ship with your Gazebo installation and are
+# NOT installed from PyPI.
+
+pymavlink
