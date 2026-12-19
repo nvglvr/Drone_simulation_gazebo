@@ -1,5 +1,8 @@
 # Autonomous Drone Survey — ArduPilot SITL + Gazebo
 
+## 🎥 Demo
+[![Drone Simulation Demo](https://img.youtube.com/vi/9sdASTUyidY/maxresdefault.jpg)](https://youtu.be/9sdASTUyidY)
+
 A fully autonomous aerial **photogrammetry / survey** pipeline that flies a simulated
 multirotor over a small city, captures the drone's onboard gimbal-camera feed, and
 produces video + GPS-tagged imagery — end to end, in simulation, with a clean path to
